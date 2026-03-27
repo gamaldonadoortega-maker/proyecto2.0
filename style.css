@@ -1,0 +1,41 @@
+body{
+  background-color:lightpink;
+  text-align:center;
+}
+h1{
+  color:black;
+  border-style:solid;
+  border-color:steelBlue;
+  border-width:2px;
+  padding:10px;
+}
+a{
+  color: black;
+  font-size: 20px;
+  border-style:solid;
+  border-color:steelBlue;
+  border-width:2px;
+  padding:10px;
+  border-radius:20px;
+}
+p{
+  color:purple;
+  word-spacing:10px;
+  font-variant:small-caps;
+  font-size:20px;
+  font-family:roboto;
+}
+.more_about_cartoon{
+  color:darkblue;
+  font-size:18px;
+}
+button {
+  border: none;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 5px;
+  background-color: #CD5C5C;
+  box-shadow: 0 0 7px 4px #FF1493;
+  cursor: pointer;
+  transition: 0.4s;
+}
